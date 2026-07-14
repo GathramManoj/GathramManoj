@@ -1,89 +1,120 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GathramManoj/GathramManoj/main/assets/banner.png" alt="Manoj Gathram Banner" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Manoj Gathram</h1>
 
 <h3 align="center">
-Full Stack Developer | React Developer | CSE Student | Open Source Enthusiast
+Full Stack Developer • React Developer • TypeScript • Node.js
 </h3>
 
 <p align="center">
-<a href="https://manu41.vercel.app">🌐 Portfolio</a> •
-<a href="https://github.com/GathramManoj">GitHub</a>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;React+%7C+TypeScript+Developer;Building+Modern+Web+Applications;Always+Learning+New+Technologies;Open+Source+Enthusiast" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://manu41.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/GathramManoj">
+    <img src="https://img.shields.io/github/followers/GathramManoj?style=for-the-badge&logo=github&color=7C3AED" />
+  </a>
+
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <img src="https://komarev.com/ghpvc/?username=GathramManoj&style=for-the-badge&color=8B5CF6" />
 </p>
 
 ---
 
-## 🚀 About Me
+# 💫 About Me
 
-- 🎓 Final Year Computer Science Engineering Student
-- 💻 Full Stack Web Developer
-- ⚛️ React & TypeScript Developer
-- 🌱 Currently learning System Design, Docker & AWS
-- 🚀 Passionate about building scalable web applications
-- 🎯 Goal: Become a Software Engineer at a top product company
+```yaml
+Name: Manoj Gathram
+
+Role: Full Stack Developer
+
+Location: India
+
+Education:
+  B.Tech Computer Science Engineering
+
+Currently Learning:
+  - Docker
+  - Kubernetes
+  - AWS
+  - System Design
+
+Tech Interests:
+  - Full Stack Development
+  - Cloud Computing
+  - DevOps
+  - Open Source
+
+Goal:
+  Software Engineer at a Product Company
+```
 
 ---
 
-## 🛠 Tech Stack
+# 🚀 Tech Stack
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,postgres,mongodb,supabase,tailwind,html,css,vite,git,github,docker,linux,vscode,vercel,postman" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,postgres,mongodb,supabase,tailwind,html,css,vite,docker,git,github,linux,aws,vercel,postman,vscode&theme=dark"/>
 
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# 📊 GitHub Stats
 
-### 🚗 Smart Parking System
-AI-powered smart parking solution.
+<p align="center">
 
-### 🎓 VConnect ERP
-Complete College ERP platform with authentication and role-based access.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=GathramManoj&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-### 📝 VQuiz
-Online weekly quiz platform with timer and leaderboard.
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GathramManoj&layout=compact&theme=tokyonight&hide_border=true"/>
 
-### 🏨 RideONow
-Real-time hotel booking platform.
+</p>
 
----
+<p align="center">
 
-## 📊 GitHub Stats
+<img src="https://streak-stats.demolab.com?user=GathramManoj&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-stats.vercel.app/api?username=GathramManoj&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=GathramManoj&layout=compact&theme=tokyonight)
-
-![](https://streak-stats.demolab.com?user=GathramManoj&theme=tokyonight)
+</p>
 
 ---
 
-## 📈 Contribution Graph
+# 📈 Contribution Graph
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=GathramManoj&theme=tokyo-night)
+<p align="center">
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GathramManoj&theme=tokyo-night"/>
 
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=GathramManoj&theme=tokyonight&no-frame=true&row=1&column=6)
+</p>
 
 ---
 
-## 🌐 Connect with Me
+# 🏆 GitHub Trophies
 
-🌍 Portfolio  
-https://manu41.vercel.app
+<p align="center">
 
-💼 GitHub  
-https://github.com/GathramManoj
+<img src="https://github-profile-trophy.vercel.app/?username=GathramManoj&theme=tokyonight&row=2&column=4&no-frame=true"/>
 
-📧 Email  
-your-email@example.com
-
-💼 LinkedIn  
-(Add your LinkedIn)
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+# 🌐 Connect With Me
+
+- 🌍 Portfolio → **https://manu41.vercel.app**
+- 💻 GitHub → **https://github.com/GathramManoj**
+- 💼 LinkedIn → **Add your LinkedIn URL**
+- 📧 Email → **your-email@example.com**
+
+---
+
+⭐ **"Building scalable, modern, and impactful web applications."**
